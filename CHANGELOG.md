@@ -10,6 +10,9 @@
 ### secrets-audit
 - Une capture du rapport sur la carte secrets-audit, prise sur un dépôt fictif (valeurs masquées par l'outil)
 
+### Home
+- Nouvelle carte Home : application Android de suivi de la température et de l'humidité de la maison, avec quatre captures prises sur des données fictives (accueil, capteurs, courbes, plan)
+
 ### Cursus
 - Quatre captures sur la carte Cursus (progression, tableau de bord de l'école, promotion, échanges), prises sur des données fictives avec le visuel « livret d'apprentissage » du projet
 
