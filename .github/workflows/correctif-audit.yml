@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
-      - run: npm audit fix
+      - run: npm audit fix || true
       - run: npm audit --audit-level=high
       - name: Pousser le verrou corrigé
         run: |
