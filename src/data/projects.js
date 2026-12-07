@@ -255,6 +255,61 @@ export const projects = [
   }),
 
   new Project({
+    title: 'Home : température et humidité de la maison',
+
+    context:
+      'Suivre la température et l’humidité de chaque pièce de ma maison en travaux, et savoir quand elle est assez sèche pour poser un parquet ou une peinture.',
+
+    problem:
+      'Les applications des thermo-hygromètres sont fermées sur leur cloud, ne gardent pas longtemps les relevés et ne parlent pas aux autres outils de la maison.',
+
+    solution:
+      'Application Android qui lit les capteurs ThermoPro TP357 en Bluetooth, garde les relevés sur le téléphone et les présente par pièce : courbes, alertes de gel et d’humidité, plan de la maison, widgets d’écran d’accueil. Rien ne sort du téléphone par défaut ; Atelier lit le même fichier d’échange.',
+
+    contribution:
+      'Projet personnel, conçu, développé et testé seul, pour ma propre maison.',
+
+    technologies: ['Flutter', 'Dart', 'Kotlin', 'Bluetooth LE', 'GitHub Actions'],
+
+    highlights: [
+      'Décodage des trames Bluetooth du capteur isolé dans du Dart pur, testé sur des trames fixes ; le Bluetooth passe par une interface remplacée par une fausse dans les tests.',
+      'Relevé toutes les 5 minutes par un service Android, application fermée, avec widgets d’écran d’accueil (pièces au choix, plan d’un étage coloré par température).',
+      'Courbes par période, extrêmes, point de rosée, comparaison de deux périodes, détection des trous de relevé et étalonnage de deux capteurs côte à côte.',
+      'Pilotage des climatisations Daikin sur le réseau privé de la maison, du poêle à pellets et de relais Wi-Fi ; les adresses hors réseau privé sont refusées.',
+      'Plan de la maison dessiné pièce par pièce, une température souhaitée par profil (confort, nuit, éco, absent) et un mode vacances hors gel.',
+      'Journaux détaillés et rapport de problème déposés sur un ordinateur du réseau privé, sans envoi vers Internet.',
+      'Règles en Dart pur couvertes à plus de 95 % en intégration continue ; captures d’écran générées sur des données fictives.',
+    ],
+
+    images: [
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/home-accueil.png`,
+        alt: 'Accueil de Home : météo, plage de températures des pièces et alertes, sur des données fictives',
+        portrait: true,
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/home-capteurs.png`,
+        alt: 'Liste des capteurs de Home : température, humidité et niveau de l’air de chaque pièce',
+        portrait: true,
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/home-tendances.png`,
+        alt: 'Courbes de température et d’humidité d’un capteur sur plusieurs jours',
+        portrait: true,
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/home-plan.png`,
+        alt: 'Plan d’un étage de la maison, pièces colorées selon leur température',
+        portrait: true,
+      },
+    ],
+
+    githubUrl: 'https://github.com/Remiverhaeghe/home',
+
+    stack: ['Flutter'],
+  }),
+
+  new Project({
     title: 'Cursus : suivi des compétences d’apprentis',
 
     context:
