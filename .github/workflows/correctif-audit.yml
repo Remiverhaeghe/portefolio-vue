@@ -1,9 +1,11 @@
 name: Correctif audit npm
 
-# Lancé à la main quand l'audit signale une dépendance : met le verrou à jour
-# avec les versions corrigées et pousse le résultat sur une branche.
+# Lancé par un push sur fix/audit-npm quand l'audit signale une dépendance :
+# met le verrou à jour avec les versions corrigées et pousse le résultat sur
+# fix/audit-verrou.
 on:
-  workflow_dispatch:
+  push:
+    branches: [fix/audit-npm]
 
 permissions:
   contents: write
