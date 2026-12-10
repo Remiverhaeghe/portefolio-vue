@@ -310,6 +310,55 @@ export const projects = [
   }),
 
   new Project({
+    title: 'Jalon : échéances et entretien du quotidien',
+
+    context:
+      'Ne plus rater un renouvellement d’abonnement, un entretien de la voiture ou la fin d’une garantie, et garder les papiers de la famille en ordre.',
+
+    problem:
+      'Les échéances vivent dans des mails, des contrats et des têtes : un préavis dépassé se paie un an de plus, et un papier manquant se découvre au moment de le fournir.',
+
+    solution:
+      'Application Android hors ligne qui réunit abonnements, entretiens et garanties sur un même cadran des 60 prochains jours, avec des rappels en notifications locales. Pas de compte, pas de serveur, aucune autorisation réseau : tout reste sur le téléphone.',
+
+    contribution:
+      'Projet personnel, conçu, développé et testé seul, pour mes propres échéances.',
+
+    technologies: ['Flutter', 'Dart', 'Kotlin', 'GitHub Actions'],
+
+    highlights: [
+      'Règles de calcul en Dart pur, séparées de l’interface, couvertes à plus de 95 % et contrôlées en intégration continue.',
+      'Chaque abonnement chiffre son coût par mois, par an et sur 10 ans, et l’économie d’une résiliation ; un entretien suit son rythme en mois et en kilomètres.',
+      'Papiers par dossier : ce qui manque mois par mois, avec une photo facultative de chaque papier.',
+      'Verrou par code (rangé en empreinte salée, attente croissante après des échecs) et sauvegarde chiffrée par mot de passe en AES-256-GCM.',
+      'Version web pour l’iPhone (données dans le navigateur, cache hors ligne) et widget d’écran d’accueil Android.',
+      'Captures d’écran générées par l’intégration continue sur des données fictives.',
+    ],
+
+    images: [
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/jalon-accueil.png`,
+        alt: 'Accueil de Jalon : cadran des 60 prochains jours et totaux, sur des données fictives',
+        portrait: true,
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/jalon-abonnement.png`,
+        alt: 'Fiche d’un abonnement de Jalon : coût par mois, par an et sur 10 ans, changement de prix',
+        portrait: true,
+      },
+      {
+        src: `${import.meta.env.BASE_URL}images/projects/jalon-calendrier.png`,
+        alt: 'Calendrier mensuel de Jalon avec les échéances de chaque jour',
+        portrait: true,
+      },
+    ],
+
+    githubUrl: 'https://github.com/Remiverhaeghe/jalon',
+
+    stack: ['Flutter'],
+  }),
+
+  new Project({
     title: 'Cursus : suivi des compétences d’apprentis',
 
     context:
