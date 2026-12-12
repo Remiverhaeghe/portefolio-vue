@@ -264,7 +264,7 @@ export const projects = [
       'Les applications des thermo-hygromètres sont fermées sur leur cloud, ne gardent pas longtemps les relevés et ne parlent pas aux autres outils de la maison.',
 
     solution:
-      'Application Android qui lit les capteurs ThermoPro TP357 en Bluetooth, garde les relevés sur le téléphone et les présente par pièce : courbes, alertes de gel et d’humidité, plan de la maison, widgets d’écran d’accueil. Rien ne sort du téléphone par défaut ; Atelier lit le même fichier d’échange.',
+      'Application Android qui lit les capteurs ThermoPro TP357 en Bluetooth, garde les relevés sur le téléphone et les présente par pièce : courbes, alertes de gel et d’humidité, plan de la maison, widgets d’écran d’accueil. Tout reste sur le téléphone ; seules exceptions, choisies par l’utilisateur : la météo extérieure et le compte Daikin Onecta. Atelier lit le même fichier d’échange.',
 
     contribution:
       'Projet personnel, conçu, développé et testé seul, pour ma propre maison.',
@@ -275,7 +275,8 @@ export const projects = [
       'Décodage des trames Bluetooth du capteur isolé dans du Dart pur, testé sur des trames fixes ; le Bluetooth passe par une interface remplacée par une fausse dans les tests.',
       'Relevé toutes les 5 minutes par un service Android, application fermée, avec widgets d’écran d’accueil (pièces au choix, plan d’un étage coloré par température).',
       'Courbes par période, extrêmes, point de rosée, comparaison de deux périodes, détection des trous de relevé et étalonnage de deux capteurs côte à côte.',
-      'Pilotage des climatisations Daikin sur le réseau privé de la maison, du poêle à pellets et de relais Wi-Fi ; les adresses hors réseau privé sont refusées.',
+      'Pilotage des climatisations Daikin sur le réseau privé de la maison ou par le cloud Onecta (limité aux deux serveurs de Daikin, avec un compteur des 200 requêtes du jour), du poêle à pellets et de relais Wi-Fi ; les adresses hors réseau privé sont refusées pour les appareils locaux.',
+      'Santé des capteurs : icône de pile lue dans l’annonce Bluetooth, alerte de pile faible, force du signal par capteur, estimation de l’autonomie, et analyses des courbes (refroidissement de nuit, décalage entre deux pièces) présentées comme des indices.',
       'Plan de la maison dessiné pièce par pièce, une température souhaitée par profil (confort, nuit, éco, absent) et un mode vacances hors gel.',
       'Journaux détaillés et rapport de problème déposés sur un ordinateur du réseau privé, sans envoi vers Internet.',
       'Règles en Dart pur couvertes à plus de 95 % en intégration continue ; captures d’écran générées sur des données fictives.',
