@@ -3,6 +3,7 @@
 ## Non publié
 
 ### Projets
+- Carte Home : réglage de la ventilation et du flux d'air des clims Onecta ajouté
 - Carte Home à jour : cloud Daikin Onecta et météo en exceptions choisies, santé des capteurs (pile, signal, autonomie) et analyses des courbes
 - Carte Jalon (application Android d'échéances et d'entretien) avec trois captures sur données fictives ; le compteur de projets passe à 9
 

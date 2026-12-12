@@ -275,7 +275,7 @@ export const projects = [
       'Décodage des trames Bluetooth du capteur isolé dans du Dart pur, testé sur des trames fixes ; le Bluetooth passe par une interface remplacée par une fausse dans les tests.',
       'Relevé toutes les 5 minutes par un service Android, application fermée, avec widgets d’écran d’accueil (pièces au choix, plan d’un étage coloré par température).',
       'Courbes par période, extrêmes, point de rosée, comparaison de deux périodes, détection des trous de relevé et étalonnage de deux capteurs côte à côte.',
-      'Pilotage des climatisations Daikin sur le réseau privé de la maison ou par le cloud Onecta (limité aux deux serveurs de Daikin, avec un compteur des 200 requêtes du jour), du poêle à pellets et de relais Wi-Fi ; les adresses hors réseau privé sont refusées pour les appareils locaux.',
+      'Pilotage des climatisations Daikin sur le réseau privé de la maison ou par le cloud Onecta (limité aux deux serveurs de Daikin, avec un compteur des 200 requêtes du jour, et réglage de la vitesse du ventilateur et du flux d’air quand la clim le permet), du poêle à pellets et de relais Wi-Fi ; les adresses hors réseau privé sont refusées pour les appareils locaux.',
       'Santé des capteurs : icône de pile lue dans l’annonce Bluetooth, alerte de pile faible, force du signal par capteur, estimation de l’autonomie, et analyses des courbes (refroidissement de nuit, décalage entre deux pièces) présentées comme des indices.',
       'Plan de la maison dessiné pièce par pièce, une température souhaitée par profil (confort, nuit, éco, absent) et un mode vacances hors gel.',
       'Journaux détaillés et rapport de problème déposés sur un ordinateur du réseau privé, sans envoi vers Internet.',
