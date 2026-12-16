@@ -278,7 +278,8 @@ export const projects = [
       'Pilotage des climatisations Daikin sur le réseau privé de la maison ou par le cloud Onecta (limité aux deux serveurs de Daikin, avec un compteur des 200 requêtes du jour, et réglage de la vitesse du ventilateur et du flux d’air quand la clim le permet), du poêle à pellets et de relais Wi-Fi ; les adresses hors réseau privé sont refusées pour les appareils locaux.',
       'Santé des capteurs : icône de pile lue dans l’annonce Bluetooth, alerte de pile faible, force du signal par capteur, estimation de l’autonomie, et analyses des courbes (refroidissement de nuit, décalage entre deux pièces) présentées comme des indices.',
       'Plan de la maison dessiné pièce par pièce, une température souhaitée par profil (confort, nuit, éco, absent) et un mode vacances hors gel.',
-      'Journaux détaillés et rapport de problème déposés sur un ordinateur du réseau privé, sans envoi vers Internet.',
+      'Journaux détaillés et rapport de problème déposés sur un ordinateur du réseau privé, sans envoi vers Internet ; leur analyse a fait trouver des défauts réels du relevé, corrigés avec un test.',
+      'Accueil à blocs choisis : météo, lever et coucher du soleil, pièces en miniature, ce qui est en marche avec un interrupteur par clim ; chaque température dit si elle vient d’un capteur ou de la sonde de la clim, et de quand elle date.',
       'Règles en Dart pur couvertes à plus de 95 % en intégration continue ; captures d’écran générées sur des données fictives.',
     ],
 
@@ -320,18 +321,20 @@ export const projects = [
       'Les échéances vivent dans des mails, des contrats et des têtes : un préavis dépassé se paie un an de plus, et un papier manquant se découvre au moment de le fournir.',
 
     solution:
-      'Application Android hors ligne qui réunit abonnements, entretiens et garanties sur un même cadran des 60 prochains jours, avec des rappels en notifications locales. Pas de compte, pas de serveur, aucune autorisation réseau : tout reste sur le téléphone.',
+      'Application Android qui réunit abonnements, entretiens et garanties sur un même cadran des 60 prochains jours, avec des rappels en notifications locales. Pas de compte, pas de serveur : tout reste sur le téléphone, et le seul envoi possible part, à la demande, vers un ordinateur du réseau privé de la maison.',
 
     contribution:
       'Projet personnel, conçu, développé et testé seul, pour mes propres échéances.',
 
-    technologies: ['Flutter', 'Dart', 'Kotlin', 'GitHub Actions'],
+    technologies: ['Flutter', 'Dart', 'Kotlin', 'Python', 'GitHub Actions'],
 
     highlights: [
       'Règles de calcul en Dart pur, séparées de l’interface, couvertes à plus de 95 % et contrôlées en intégration continue.',
       'Chaque abonnement chiffre son coût par mois, par an et sur 10 ans, et l’économie d’une résiliation ; un entretien suit son rythme en mois et en kilomètres.',
-      'Papiers par dossier : ce qui manque mois par mois, avec une photo facultative de chaque papier.',
-      'Verrou par code (rangé en empreinte salée, attente croissante après des échecs) et sauvegarde chiffrée par mot de passe en AES-256-GCM.',
+      'Papiers par dossier : ce qui manque mois par mois, photo ou scan de plusieurs pages, lecture des factures hors ligne (ML Kit) et recherche dans le texte des papiers.',
+      'Logements loués : loyers et dépenses par logement, lignes de la déclaration 2044, déficit foncier, comparaison du micro-foncier et du réel, fiche de l’année en PDF et rappel de la date limite de déclaration.',
+      'Classeur en Python sur le PC : il range les documents déposés dans un dossier (type, période, personne), écarte les doublons, liste les papiers manquants et prépare un fichier que l’application importe.',
+      'Verrou par code (rangé en empreinte salée, attente croissante après des échecs) et sauvegarde chiffrée par mot de passe en AES-256-GCM, envoyable à un ordinateur du réseau privé seulement.',
       'Version web pour l’iPhone (données dans le navigateur, cache hors ligne) et widget d’écran d’accueil Android.',
       'Captures d’écran générées par l’intégration continue sur des données fictives.',
     ],
@@ -381,6 +384,7 @@ export const projects = [
       'FrankenPHP',
       'Docker',
       'PHPUnit',
+      'Playwright',
       'GitHub Actions',
     ],
 
@@ -389,6 +393,7 @@ export const projects = [
       'Calcul de la progression isolé de la base de données et testé seul.',
       'Double authentification TOTP pour l’école et les tuteurs, mots de passe en Argon2id, CSP avec nonce, export et suppression de son compte.',
       'PHPStan, PHP-CS-Fixer, tests de mutation Infection et recherche de secrets en intégration continue.',
+      'Vérification web en intégration continue avec Playwright : chaque page de chaque profil parcourue, aucun débordement sur un écran de 360 px et aucun défaut d’accessibilité sérieux relevé par axe-core.',
       'Un visuel propre : un livret d’apprentissage, avec papier craie, encre verte, tampons de niveau et titres en serif.',
     ],
 
