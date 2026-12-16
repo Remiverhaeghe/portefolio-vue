@@ -3,6 +3,9 @@
 ## Non publié
 
 ### Projets
+- Carte Jalon à jour : logements loués (2044, déficit, micro ou réel, fiche PDF, rappel de déclaration), Classeur Python du PC, scan et lecture des factures ; l'envoi possible vers un ordinateur du réseau privé est dit, au lieu de « aucune autorisation réseau » ; captures de la fiche d'abonnement et du calendrier refaites
+- Carte Home : interrupteur des clims à l'accueil, origine et âge des températures, analyse des journaux
+- Carte Cursus : vérification web en CI (Playwright, 360 px, axe-core)
 - Carte Home : réglage de la ventilation et du flux d'air des clims Onecta ajouté
 - Carte Home à jour : cloud Daikin Onecta et météo en exceptions choisies, santé des capteurs (pile, signal, autonomie) et analyses des courbes
 - Carte Jalon (application Android d'échéances et d'entretien) avec trois captures sur données fictives ; le compteur de projets passe à 9
