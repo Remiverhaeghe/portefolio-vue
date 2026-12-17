@@ -2,6 +2,9 @@
 
 ## Non publié
 
+### Sécurité
+- Dépendances de développement : `glob` 14.0.6 et `minimatch` 11.0.8 imposés par `overrides` (alertes Dependabot #2, #3, #5 et #7, déni de service et motifs `ignore` contournés), `semver` passé en 6.3.2 et 7.8.6 (ReDoS) ; `npm audit` ne relève plus rien
+
 ### Projets
 - Carte Jalon à jour : logements loués (2044, déficit, micro ou réel, fiche PDF, rappel de déclaration), Classeur Python du PC, scan et lecture des factures ; l'envoi possible vers un ordinateur du réseau privé est dit, au lieu de « aucune autorisation réseau » ; captures de la fiche d'abonnement et du calendrier refaites
 - Carte Home : interrupteur des clims à l'accueil, origine et âge des températures, analyse des journaux
